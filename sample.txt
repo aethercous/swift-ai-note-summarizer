@@ -1,0 +1,2 @@
+Ship the MVP by Friday. Blockers: missing API keys and flaky scraper tests.
+Next: finish lead scraper docs and cut a release.
